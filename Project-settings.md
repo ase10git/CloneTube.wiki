@@ -27,7 +27,7 @@ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)
 - Figma : 구현 시 참고할 이미지 자료 공유
 - Google Sheet : 멤버별 담당 파트 정리
 
-### 배포
+### 💡 배포
 - Render
 
 ## 2️⃣ 프로젝트 운영
