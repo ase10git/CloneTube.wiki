@@ -1,1 +1,9 @@
-Welcome to the CloneTube wiki!
+## CloneTube 프로젝트
+
+1. 프로젝트 개발 내용
+
+2. 개발 담당 파트
+
+3. 멤버별 개발 소감
+
+4. 개발 중 문제 해결 방법
