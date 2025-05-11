@@ -1,5 +1,8 @@
 # CloneTube
 
+## 프로젝트 설정
+- [[프로젝트 설정|https://github.com/ase10git/CloneTube/wiki/Project-settings]]
+
 ## 프로젝트 개발 내용
 <details>
 <summary>1️⃣ 홈 페이지</summary>
