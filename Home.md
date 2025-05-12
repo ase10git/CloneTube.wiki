@@ -1,6 +1,6 @@
 ## CloneTube 프로젝트
 
-1. [[프로젝트 설정|https://github.com/ase10git/CloneTube/wiki/Project-settings]]
+1. [[프로젝트 설정|https://github.com/ase10git/CloneTube/wiki/프로젝트 설정]]
 
 2. 프로젝트 개발 내용
 
