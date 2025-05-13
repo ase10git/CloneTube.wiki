@@ -1,4 +1,4 @@
-## CloneTube 프로젝트
+## CloneTube 프로젝트 Wiki
 
 1. [[프로젝트 설정|프로젝트 설정]]
 
